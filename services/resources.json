@@ -1129,6 +1129,14 @@
   },
   {
     "id": 142,
+    "category": "Tools",
+    "title": "BestJSON",
+    "description": "Format and validate JSON locally in your browser.",
+    "link": "https://bestjson.com/",
+    "license": "Free"
+  },
+  {
+    "id": 143,
     "category": "Illustrations",
     "title": "FREPNG",
     "description": "Free transparent PNG graphics featuring Bengali calligraphy and Bangla typography for web and print layouts.",
