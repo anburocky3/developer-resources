@@ -1142,5 +1142,13 @@
     "description": "Free transparent PNG graphics featuring Bengali calligraphy and Bangla typography for web and print layouts.",
     "link": "https://frepng.com/",
     "license": "Free"
+  },
+  {
+    "id": 144,
+    "category": "Tools",
+    "title": "Health Vietnam",
+    "description": "60 free browser-private clinical calculators, 52 health quizzes, 5 Agent Skills (SKILL.md), OpenAPI v1.3.0, and a zero-auth remote MCP server with 12 read-only tools (educational reference only).",
+    "link": "https://healthvietnam.com/",
+    "license": "Free"
   }
 ]
