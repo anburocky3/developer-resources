@@ -1142,5 +1142,13 @@
     "description": "Free transparent PNG graphics featuring Bengali calligraphy and Bangla typography for web and print layouts.",
     "link": "https://frepng.com/",
     "license": "Free"
+  },
+  {
+    "id": 144,
+    "category": "Tools",
+    "title": "AllRatesToday",
+    "description": "JSON exchange rates from central banks, usable without an API key.",
+    "link": "https://allratestoday.com/open-api/",
+    "license": "Freemium"
   }
 ]
