@@ -1142,5 +1142,21 @@
     "description": "Free transparent PNG graphics featuring Bengali calligraphy and Bangla typography for web and print layouts.",
     "link": "https://frepng.com/",
     "license": "Free"
+  },
+  {
+    "id": 144,
+    "category": "Tools",
+    "title": "Bunny Cleaner HEIC to JPG",
+    "description": "Batch convert up to ten HEIC or HEIF photos to JPEG in the browser before importing them into a design editor.",
+    "link": "https://bunnycleaner.com/heic-to-jpg/",
+    "license": "Free"
+  },
+  {
+    "id": 145,
+    "category": "Tools",
+    "title": "Bunny Sign Signature Generator",
+    "description": "Create a handwritten signature with a mouse or touch input and save it as a transparent PNG for layouts.",
+    "link": "https://sign.bunnypdf.com/signature-generator/",
+    "license": "Free"
   }
 ]
