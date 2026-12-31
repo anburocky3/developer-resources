@@ -1142,5 +1142,13 @@
     "description": "Free transparent PNG graphics featuring Bengali calligraphy and Bangla typography for web and print layouts.",
     "link": "https://frepng.com/",
     "license": "Free"
+  },
+  {
+    "id": 146,
+    "category": "Tools",
+    "title": "12happy",
+    "description": "Checks your websites, APIs and servers every 5 minutes and alerts you when one goes down. 50 free monitors.",
+    "link": "https://www.12hpy.com/free-uptime-monitoring",
+    "license": "Freemium"
   }
 ]
