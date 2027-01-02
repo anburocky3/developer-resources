@@ -1142,5 +1142,13 @@
     "description": "Free transparent PNG graphics featuring Bengali calligraphy and Bangla typography for web and print layouts.",
     "link": "https://frepng.com/",
     "license": "Free"
+  },
+  {
+    "id": 144,
+    "category": "Tools",
+    "title": "FineDot",
+    "description": "Native Apple Silicon Mac-to-Mac remote desktop (macOS 15+) with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, native IME, and direct end-to-end encrypted LAN/Tailscale connections without cloud relays. Unlimited free hosts, 14 active-day trial, $24/$59 one-time purchase.",
+    "link": "https://finedot.app/",
+    "license": "Freemium"
   }
 ]
